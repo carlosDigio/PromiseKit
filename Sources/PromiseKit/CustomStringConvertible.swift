@@ -27,7 +27,6 @@ extension Promise: CustomDebugStringConvertible {
     }
 }
 
-#if !SWIFT_PACKAGE
 extension AnyPromise {
     /// - Returns: A description of the state of this promise.
     override open var description: String {
@@ -41,4 +40,3 @@ extension AnyPromise {
         }
     }
 }
-#endif

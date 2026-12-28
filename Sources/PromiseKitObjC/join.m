@@ -3,7 +3,7 @@
 #import <libkern/OSAtomic.h>
 @import Foundation.NSError;
 @import Foundation.NSNull;
-#import "PromiseKit.h"
+#import <PromiseKit/PromiseKit.h>
 #import <stdatomic.h>
 
 /**

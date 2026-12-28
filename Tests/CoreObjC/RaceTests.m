@@ -1,5 +1,5 @@
 @import Foundation;
-@import PromiseKit;
+#import <PromiseKit/PromiseKit.h>
 @import XCTest;
 #define PMKTestErrorDomain @"PMKTestErrorDomain"
 

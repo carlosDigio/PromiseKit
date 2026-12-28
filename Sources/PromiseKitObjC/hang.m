@@ -1,4 +1,4 @@
-#import "AnyPromise.h"
+#import <PromiseKit/AnyPromise.h>
 #import "AnyPromise+Private.h"
 @import CoreFoundation.CFRunLoop;
 

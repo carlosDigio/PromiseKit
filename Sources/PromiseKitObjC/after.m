@@ -1,4 +1,4 @@
-#import "AnyPromise.h"
+#import <PromiseKit/AnyPromise.h>
 @import Dispatch;
 @import Foundation.NSDate;
 @import Foundation.NSValue;

@@ -1,4 +1,6 @@
 import Foundation
+import PMKObjCTestHelpers
+import PMKSwiftTestHelpers
 import PromiseKit
 import XCTest
 

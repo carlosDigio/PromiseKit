@@ -23,7 +23,7 @@
 #define IsError(o) [o isKindOfClass:[NSError class]]
 #define IsPromise(o) [o isKindOfClass:[AnyPromise class]]
 
-#import "AnyPromise.h"
+#import <PromiseKit/AnyPromise.h>
 
 @class PMKArray;
 

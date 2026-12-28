@@ -1,6 +1,5 @@
-@import PromiseKit;
+#import <PromiseKit/PromiseKit.h>
 @import XCTest;
-#import "Infrastructure.h"
 #define PMKTestErrorDomain @"PMKTestErrorDomain"
 
 static inline NSError *dummyWithCode(NSInteger code) {

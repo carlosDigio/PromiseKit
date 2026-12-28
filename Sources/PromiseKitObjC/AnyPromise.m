@@ -1,11 +1,7 @@
-#if __has_include("PromiseKit-Swift.h")
-    #import "PromiseKit-Swift.h"
-#else
-    #import <PromiseKit/PromiseKit-Swift.h>
-#endif
+#import "PMKBox.h"
 #import "PMKCallVariadicBlock.m"
 #import "AnyPromise+Private.h"
-#import "AnyPromise.h"
+#import <PromiseKit/AnyPromise.h>
 
 NSString *const PMKErrorDomain = @"PMKErrorDomain";
 
@@ -23,20 +19,20 @@ NSString *const PMKErrorDomain = @"PMKErrorDomain";
 - (instancetype)initWithResolver:(PMKResolver __strong *)resolver {
     self = [super init];
     if (self)
-        d = [[__AnyPromise alloc] initWithResolver:^(void (^resolve)(id)) {
+        d = [[PMKBox alloc] initWithResolver:^(void (^resolve)(id)) {
             *resolver = resolve;
         }];
     return self;
 }
 
 + (instancetype)promiseWithResolverBlock:(void (^)(PMKResolver _Nonnull))resolveBlock {
-    id d = [[__AnyPromise alloc] initWithResolver:resolveBlock];
+    id d = [[PMKBox alloc] initWithResolver:resolveBlock];
     return [[self alloc] initWith__D:d];
 }
 
 + (instancetype)promiseWithValue:(id)value {
     //TODO provide a more efficient route for sealed promises
-    id d = [[__AnyPromise alloc] initWithResolver:^(void (^resolve)(id)) {
+    id d = [[PMKBox alloc] initWithResolver:^(void (^resolve)(id)) {
         resolve(value);
     }];
     return [[self alloc] initWith__D:d];

@@ -1,4 +1,5 @@
-@import PromiseKit;
+@import PMKSwiftTestHelpers;
+#import <PromiseKit/PromiseKit.h>
 @import XCTest;
 #import "Infrastructure.h"
 

@@ -1,4 +1,4 @@
-@import PromiseKit;
+#import <PromiseKit/PromiseKit.h>
 @import XCTest;
 
 @interface HangTests: XCTestCase @end @implementation HangTests

@@ -1,4 +1,4 @@
-#import "AnyPromise.h"
+#import <PromiseKit/AnyPromise.h>
 @import Dispatch;
 
 AnyPromise *dispatch_promise_on(dispatch_queue_t queue, id block) {

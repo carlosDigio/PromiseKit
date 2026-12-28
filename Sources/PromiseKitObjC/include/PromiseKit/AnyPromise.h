@@ -35,7 +35,7 @@ typedef void (^PMKResolver)(id __nullable) NS_REFINED_FOR_SWIFT;
 
 
 /// INTERNAL DO NOT USE
-- (instancetype __nonnull)initWith__D:(__AnyPromise * __nonnull)d;
+- (instancetype __nonnull)initWith__D:(id __nonnull)d;
 
 /**
  Creates a resolved promise.
